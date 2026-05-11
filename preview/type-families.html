@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Type families</title><link rel="stylesheet" href="_card.css">
+<style>
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .fam { border: 1px solid var(--line-1); border-radius: 12px; padding: 18px; background: #fff; }
+  .fam .name { font-family: var(--font-display); font-weight: 700; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--brand-terracotta); }
+  .fam .role { font-size: 11px; color: var(--fg-2); margin-bottom: 12px; font-family: var(--font-mono); }
+  .fam .glyphs { font-size: 36px; line-height: 1; color: var(--fg-1); }
+  .fam .weights { display:flex; gap: 10px; margin-top: 12px; font-size: 12px; color: var(--fg-2); font-family: var(--font-mono); }
+  .montserrat { font-family: 'Montserrat', sans-serif; }
+  .opensans { font-family: 'Open Sans', sans-serif; }
+</style></head><body><div class="card">
+<div class="grid">
+  <div class="fam">
+    <div class="name">Display</div>
+    <div class="role">Montserrat · 500–800</div>
+    <div class="glyphs montserrat" style="font-weight:800">Aa Gg ¿?</div>
+    <div class="weights">500 · 600 · <strong>700</strong> · <strong>800</strong></div>
+  </div>
+  <div class="fam">
+    <div class="name">Body</div>
+    <div class="role">Open Sans · 400–700</div>
+    <div class="glyphs opensans">Aa Gg ¿?</div>
+    <div class="weights"><strong>400</strong> · 500 · 600 · 700</div>
+  </div>
+</div>
+</div></body></html>

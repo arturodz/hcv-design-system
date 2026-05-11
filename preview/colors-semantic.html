@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Semantic colors</title><link rel="stylesheet" href="_card.css">
+<style>
+  .row2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .item { display:flex; gap: 14px; align-items: center; padding: 14px; border-radius: 12px; border: 1px solid var(--line-1); background: #fff; }
+  .dot { width: 44px; height: 44px; border-radius: 10px; flex: none; }
+  .item .name { font-family: var(--font-display); font-weight: 700; font-size: 14px; }
+  .item .meta { font-family: var(--font-mono); font-size: 11px; color: var(--fg-2); margin-top: 3px; }
+  .item .desc { font-size: 12px; color: var(--fg-2); }
+</style></head><body><div class="card">
+  <div class="row2">
+    <div class="item"><div class="dot" style="background:#5b7c4a"></div><div><div class="name">Positive</div><div class="desc">Indicator improving · mesquite green</div><div class="meta">#5B7C4A</div></div></div>
+    <div class="item"><div class="dot" style="background:#eaae3c"></div><div><div class="name">Warning</div><div class="desc">Watch · indicator flat</div><div class="meta">#EAAE3C</div></div></div>
+    <div class="item"><div class="dot" style="background:#a4351d"></div><div><div class="name">Critical</div><div class="desc">Indicator regressing · cooked brick</div><div class="meta">#A4351D</div></div></div>
+    <div class="item"><div class="dot" style="background:#4a6a7c"></div><div><div class="name">Info</div><div class="desc">Neutral note · desert sky</div><div class="meta">#4A6A7C</div></div></div>
+  </div>
+</div></body></html>

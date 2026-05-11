@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" width="240" height="140">
+  <g font-family="Montserrat, sans-serif" text-anchor="middle">
+    <text x="120" y="48" font-size="28" font-weight="800" fill="#3c3936" letter-spacing="2">HERMOSILLO</text>
+    <text x="120" y="92" font-size="40" font-weight="800" fill="#ca752d" font-style="italic">¿cómo vamos?</text>
+    <g stroke="#eaae3c" stroke-width="3" stroke-linecap="round" fill="none">
+      <path d="M40,108 L80,90 L100,100 L130,82 L160,98 L200,84"></path>
+    </g>
+  </g>
+</svg>

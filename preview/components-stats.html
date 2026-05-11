@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Indicator stat</title><link rel="stylesheet" href="_card.css">
+<style>
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .stat { background: #fff; border: 1px solid var(--line-1); border-radius: 12px; padding: 18px; display:flex; flex-direction: column; gap: 6px; }
+  .eb { font-family: var(--font-display); font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brand-terracotta); }
+  .num { font-family: var(--font-display); font-weight: 800; font-size: 40px; color: var(--fg-1); font-feature-settings: "tnum" 1; line-height: 1; }
+  .unit { font-size: 16px; font-weight: 600; color: var(--fg-2); margin-left: 4px; }
+  .delta { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; }
+  .pos { color: #2f4a26; background: #e0ebd6; }
+  .neg { color: #6e1f0d; background: #f3d6cf; }
+  .lbl { font-size: 13px; color: var(--fg-2); }
+</style></head><body><div class="card">
+  <div class="grid">
+    <div class="stat">
+      <div class="eb">Percepción Ciudadana</div>
+      <div><span class="num">62</span><span class="unit">%</span></div>
+      <div><span class="delta pos">▲ 4 pts</span></div>
+      <div class="lbl">Satisfacción con servicios públicos</div>
+    </div>
+    <div class="stat">
+      <div class="eb">Agua</div>
+      <div><span class="num">38</span><span class="unit">%</span></div>
+      <div><span class="delta neg">▼ 7 pts</span></div>
+      <div class="lbl">Hogares con servicio diario</div>
+    </div>
+    <div class="stat">
+      <div class="eb">Transporte</div>
+      <div><span class="num">2.4</span><span class="unit">h</span></div>
+      <div><span class="delta neg">▼ 12 min</span></div>
+      <div class="lbl">Tiempo promedio diario</div>
+    </div>
+  </div>
+</div></body></html>

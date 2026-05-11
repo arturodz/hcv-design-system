@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Neutrals</title><link rel="stylesheet" href="_card.css">
+<style>
+  .ramp { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--line-1); }
+  .step { padding: 14px 10px; min-height: 86px; display: flex; flex-direction: column; justify-content: space-between; font-family: var(--font-mono); font-size: 11px; }
+  .step .lbl { font-family: var(--font-display); font-weight: 600; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
+  .lighten { color: #3c3936; }
+  .darken { color: #f6f1ea; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+  .pair { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border: 1px solid var(--line-1); border-radius: 8px; background: #fff; }
+  .pair .chip { width: 28px; height: 28px; border-radius: 6px; border: 1px solid var(--line-1); }
+  .pair small { display:block; color: var(--fg-2); font-family: var(--font-mono); font-size: 11px; }
+</style></head><body><div class="card">
+  <div class="eyebrow" style="margin-bottom:10px">Warm neutrals ramp</div>
+  <div class="ramp">
+    <div class="step lighten" style="background:#f6f1ea"><span class="lbl">bg-1</span><span>#F6F1EA</span></div>
+    <div class="step lighten" style="background:#ffffff"><span class="lbl">bg-2</span><span>#FFFFFF</span></div>
+    <div class="step lighten" style="background:#eee5d6"><span class="lbl">bg-3</span><span>#EEE5D6</span></div>
+    <div class="step darken" style="background:#9c8a78"><span class="lbl">fg-3</span><span>#9C8A78</span></div>
+    <div class="step darken" style="background:#6a5a4a"><span class="lbl">fg-2</span><span>#6A5A4A</span></div>
+    <div class="step darken" style="background:#3c3936"><span class="lbl">fg-1</span><span>#3C3936</span></div>
+  </div>
+  <div class="grid2">
+    <div class="pair"><div class="chip" style="background: rgba(60,57,54,0.10)"></div><div><strong>line-1</strong><small>rgba(60,57,54,0.10)</small></div></div>
+    <div class="pair"><div class="chip" style="background: rgba(60,57,54,0.18)"></div><div><strong>line-2</strong><small>rgba(60,57,54,0.18)</small></div></div>
+  </div>
+</div></body></html>

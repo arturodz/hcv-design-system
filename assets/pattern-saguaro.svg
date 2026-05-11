@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 120" width="800" height="120">
+  <defs>
+    <pattern id="paper" patternUnits="userSpaceOnUse" width="4" height="4">
+      <rect width="4" height="4" fill="transparent"></rect>
+    </pattern>
+  </defs>
+  <g fill="none" stroke="#ca752d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    
+    <path d="M0,95 L800,95"></path>
+    
+    <path d="M0,95 L60,68 L100,82 L140,55 L200,90 L260,72 L320,88 L380,60 L440,84 L500,70 L560,90 L620,66 L680,86 L740,74 L800,92"></path>
+    
+    <g>
+      <path d="M120,95 L120,55 M120,72 L120,62 Q120,52 130,52 L130,68"></path>
+      <path d="M120,72 L120,68 Q120,58 110,58 L110,70"></path>
+      <path d="M260,95 L260,40 M260,58 L260,48 Q260,38 270,38 L270,55"></path>
+      <path d="M260,62 Q260,52 250,52 L250,66"></path>
+      <path d="M430,95 L430,60 M430,72 L430,66 Q430,56 440,56 L440,70"></path>
+      <path d="M580,95 L580,48 M580,62 L580,54 Q580,44 590,44 L590,60"></path>
+      <path d="M580,68 Q580,58 570,58 L570,70"></path>
+      <path d="M710,95 L710,66 M710,76 Q710,68 718,68 L718,76"></path>
+    </g>
+    
+    <g stroke-width="1">
+      <path d="M40,98 q6,-4 12,0"></path>
+      <path d="M180,98 q8,-5 16,0"></path>
+      <path d="M340,98 q5,-3 10,0"></path>
+      <path d="M500,98 q7,-4 14,0"></path>
+      <path d="M660,98 q5,-3 10,0"></path>
+    </g>
+  </g>
+</svg>
